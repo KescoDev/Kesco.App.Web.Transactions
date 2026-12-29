@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="DSDebitorka" targetNamespace="http://tempuri.org/DSDebitorka.xsd" elementFormDefault="qualified" attributeFormDefault="qualified" xmlns="http://tempuri.org/DSDebitorka.xsd" xmlns:mstns="http://tempuri.org/DSDebitorka.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="DSDebitorka" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="Docs">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="КодКонтрагента" type="xs:int" minOccurs="0" />
+							<xs:element name="Контрагент" type="xs:string" minOccurs="0" />
+							<xs:element name="КодДокументаДоговора" type="xs:int" minOccurs="0" />
+							<xs:element name="Договор" type="xs:string" minOccurs="0" />
+							<xs:element name="КодДокументаПодтверждения" type="xs:int" minOccurs="0" />
+							<xs:element name="ДокументПодтверждения" type="xs:string" minOccurs="0" />
+							<xs:element name="КодДокументаСФ" type="xs:int" minOccurs="0" />
+							<xs:element name="РеализацияОплата" type="xs:int" minOccurs="0" />
+							<xs:element name="Дата" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="Дебет" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Кредит" type="xs:decimal" minOccurs="0" />
+							<xs:element name="ТипДокумента" type="xs:string" minOccurs="0" />
+							<xs:element name="Дней" type="xs:int" minOccurs="0" />
+							<xs:element name="ТипДней" type="xs:int" minOccurs="0" />
+							<xs:element name="СуммаДО" type="xs:decimal" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="Праздники">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Дата" type="xs:dateTime" />
+							<xs:element name="Название" type="xs:string" />
+							<xs:element name="РабочийВыходной" type="xs:unsignedByte" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="Итоги">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="КодКонтрагента" type="xs:int" minOccurs="0" />
+							<xs:element name="Контрагент" type="xs:string" minOccurs="0" />
+							<xs:element name="КодДоговора" type="xs:int" minOccurs="0" />
+							<xs:element name="Договор" type="xs:string" minOccurs="0" />
+							<xs:element name="КодДокументаРеализации" type="xs:int" minOccurs="0" />
+							<xs:element name="ДокументРеализации" type="xs:string" minOccurs="0" />
+							<xs:element name="КодДокументаСФ" type="xs:int" minOccurs="0" />
+							<xs:element name="ДолгНаНачало" type="xs:decimal" minOccurs="0" />
+							<xs:element name="УвеличениеДолга" type="xs:decimal" minOccurs="0" />
+							<xs:element name="УменьшениеДолга" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Дней" type="xs:int" minOccurs="0" />
+							<xs:element name="ТипДней" type="xs:int" minOccurs="0" />
+							<xs:element name="Просрочено" type="xs:decimal" minOccurs="0" />
+							<xs:element name="ДнейПросрочки" type="xs:int" minOccurs="0" />
+							<xs:element name="СрокОплаты" type="xs:string" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+		<xs:key name="DSDebitorkaKey3" msdata:PrimaryKey="true">
+			<xs:selector xpath=".//mstns:Праздники" />
+			<xs:field xpath="mstns:Дата" />
+		</xs:key>
+	</xs:element>
+</xs:schema>

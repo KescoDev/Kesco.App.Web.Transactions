@@ -1,0 +1,483 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <ProductVersion>7.10.3077</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{2EA12FDD-7E48-4597-A6FF-83FDE850594F}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon />
+    <AssemblyKeyContainerName />
+    <AssemblyName>transactions</AssemblyName>
+    <AssemblyOriginatorKeyFile />
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <RootNamespace>transactions</RootNamespace>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <StartupObject />
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <UseIISExpress>false</UseIISExpress>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <Use64BitIISExpress />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile />
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DocumentationFile />
+    <DebugSymbols>true</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn />
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>full</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile />
+    <DefineConstants>TRACE</DefineConstants>
+    <DocumentationFile />
+    <DebugSymbols>false</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn />
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>none</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web">
+      <Name>System.Web</Name>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services">
+      <Name>System.Web.Services</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Web">
+      <HintPath>..\_Assemblies\Web.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AktSverki.aspx.cs">
+      <DependentUpon>AktSverki.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AktSverki.aspx.designer.cs">
+      <DependentUpon>AktSverki.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\cConfigReader.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\cCreateTrade.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\cFormRedirect.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\cRenderReport.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\cSearch.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\IQuery.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\listQuery.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\queryHeader.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="classes\TransactionPage.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Debitorka.aspx.cs">
+      <DependentUpon>Debitorka.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Debitorka.aspx.designer.cs">
+      <DependentUpon>Debitorka.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="dgColumns.aspx.cs">
+      <DependentUpon>dgColumns.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="dgColumns.aspx.designer.cs">
+      <DependentUpon>dgColumns.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="dgSearch.aspx.cs">
+      <DependentUpon>dgSearch.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="dgSearch.aspx.designer.cs">
+      <DependentUpon>dgSearch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="docs\srv.asmx.cs">
+      <DependentUpon>srv.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DSDebitorka.cs">
+      <SubType>code</SubType>
+    </Compile>
+    <Compile Include="dvOpener.aspx.cs">
+      <DependentUpon>dvOpener.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="dvOpener.aspx.designer.cs">
+      <DependentUpon>dvOpener.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="extraction.aspx.cs">
+      <DependentUpon>extraction.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="extraction.aspx.designer.cs">
+      <DependentUpon>extraction.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\extendedQuery.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>extendedQuery.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\form.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>form.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filter\inputForm.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>inputForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="finop.aspx.cs">
+      <DependentUpon>finop.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="finop.aspx.designer.cs">
+      <DependentUpon>finop.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="loadDocuments.aspx.cs">
+      <DependentUpon>loadDocuments.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="loadDocuments.aspx.designer.cs">
+      <DependentUpon>loadDocuments.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="menu.ascx.cs">
+      <DependentUpon>menu.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="menu.ascx.designer.cs">
+      <DependentUpon>menu.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="payment.aspx.cs">
+      <DependentUpon>payment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="payment.aspx.designer.cs">
+      <DependentUpon>payment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pays_search.aspx.cs">
+      <DependentUpon>pays_search.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pays_search.aspx.designer.cs">
+      <DependentUpon>pays_search.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="search.aspx.cs">
+      <DependentUpon>search.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="search.aspx.designer.cs">
+      <DependentUpon>search.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="srv.asmx.cs">
+      <DependentUpon>srv.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sverka.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SverkaConfirm.aspx.cs">
+      <DependentUpon>SverkaConfirm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SverkaConfirm.aspx.designer.cs">
+      <DependentUpon>SverkaConfirm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="VzSverka.aspx.cs">
+      <DependentUpon>VzSverka.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="VzSverka.aspx.designer.cs">
+      <DependentUpon>VzSverka.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\RS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Content Include="AktSverki.aspx" />
+    <Content Include="dateInterval.js" />
+    <Content Include="Debitorka.aspx" />
+    <Content Include="dgColumns.aspx" />
+    <Content Include="dgSearch.aspx" />
+    <Content Include="docs\srv.asmx" />
+    <Content Include="DSDebitorka.xsd" />
+    <Content Include="dvOpener.aspx" />
+    <Content Include="extraction.aspx" />
+    <Content Include="filter\extendedQuery.aspx" />
+    <Content Include="filter\form.aspx" />
+    <Content Include="filter\inputForm.aspx" />
+    <Content Include="finop.aspx" />
+    <Content Include="Global.asax">
+      <SubType>Component</SubType>
+    </Content>
+    <Content Include="loadDocuments.aspx" />
+    <Content Include="menu.ascx" />
+    <Content Include="payment.aspx" />
+    <Content Include="pays_search.aspx" />
+    <Content Include="p_help.htm" />
+    <Content Include="search.aspx" />
+    <Content Include="srv.asmx" />
+    <Content Include="SverkaConfirm.aspx" />
+    <Content Include="VzSverka.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="_search.js" />
+    <EmbeddedResource Include="AktSverki.aspx.en.resX">
+      <DependentUpon>AktSverki.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AktSverki.aspx.ru.resX">
+      <DependentUpon>AktSverki.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Debitorka.aspx.resx">
+      <DependentUpon>Debitorka.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="dgColumns.aspx.resx">
+      <DependentUpon>dgColumns.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="dgSearch.aspx.resx">
+      <DependentUpon>dgSearch.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="docs\srv.asmx.resx">
+      <DependentUpon>srv.asmx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="dvOpener.aspx.resx">
+      <DependentUpon>dvOpener.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="extraction.aspx.resx">
+      <DependentUpon>extraction.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="filter\extendedQuery.aspx.resx">
+      <DependentUpon>extendedQuery.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="filter\form.aspx.resx">
+      <DependentUpon>form.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="filter\inputForm.aspx.resx">
+      <DependentUpon>inputForm.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="finop.aspx.resx">
+      <DependentUpon>finop.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Global.asax.resx">
+      <DependentUpon>Global.asax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="loadDocuments.aspx.resx">
+      <DependentUpon>loadDocuments.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menu.ascx.resx">
+      <DependentUpon>menu.ascx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="payment.aspx.resx">
+      <DependentUpon>payment.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="pays_search.aspx.resx">
+      <DependentUpon>pays_search.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="search.aspx.resx">
+      <DependentUpon>search.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="srv.asmx.resx">
+      <DependentUpon>srv.asmx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SverkaConfirm.aspx.resx">
+      <DependentUpon>SverkaConfirm.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VzSverka.aspx.resx">
+      <DependentUpon>VzSverka.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="DSDebitorka.xsc">
+      <DependentUpon>DSDebitorka.xsd</DependentUpon>
+    </None>
+    <None Include="DSDebitorka.xss">
+      <DependentUpon>DSDebitorka.xsd</DependentUpon>
+    </None>
+    <None Include="DSDebitorka.xsx">
+      <DependentUpon>DSDebitorka.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\RS\DocumentMapNode.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\RS\ExecutionInfo.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\RS\ExecutionInfo2.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\RS\Extension.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\RS\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\RS\reportexecution2005.wsdl" />
+    <None Include="Web References\RS\Warning.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{CF845C55-C321-4742-B673-E6212D061ED9}" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kesco.Lib.Log\Kesco.Lib.Log.csproj">
+      <Project>{FC924B22-160A-4F7F-98EB-63E420DE694E}</Project>
+      <Name>Kesco.Lib.Log</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Config\Kesco.Lib.Web.Config.csproj">
+      <Project>{1B2ED593-CFC4-4C0E-980B-A407D506016A}</Project>
+      <Name>Kesco.Lib.Web.Config</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.ConvertExtention\Kesco.Lib.Web.ConvertExtention.csproj">
+      <Project>{54285838-8D58-4BF0-9756-A2AD66E1524B}</Project>
+      <Name>Kesco.Lib.Web.ConvertExtention</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Corporate\Kesco.Lib.Web.Corporate.csproj">
+      <Project>{391C207C-B9C6-43D3-9A92-69A60B6C6E32}</Project>
+      <Name>Kesco.Lib.Web.Corporate</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DataObjectModel\Kesco.Lib.Web.DataObjectModel.csproj">
+      <Project>{88C502A2-4FCD-4D27-9D6D-74ED1A5F3C8F}</Project>
+      <Name>Kesco.Lib.Web.DataObjectModel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DBManager\Kesco.Lib.Web.DBManager.csproj">
+      <Project>{8066C459-DFDE-49E3-A051-B189B895FA96}</Project>
+      <Name>Kesco.Lib.Web.DBManager</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DocTypes\Kesco.Lib.Web.DocTypes.csproj">
+      <Project>{35D2BE11-B756-4C51-918F-A1E9333D676C}</Project>
+      <Name>Kesco.Lib.Web.DocTypes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Entities\Kesco.Lib.Web.Entities.csproj">
+      <Project>{0F8976F3-D31F-4545-8637-4C505D799B82}</Project>
+      <Name>Kesco.Lib.Web.Entities</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://openfire.testcom.com/reportserver/reportexecution2005.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\RS\</RelPath>
+      <UpdateFromURL>http://openfire.testcom.com/reportserver/reportexecution2005.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>transactions_RS_ReportExecutionService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent />
+    <PostBuildEvent>if  "$(ConfigurationName)" == "Release"  $(SolutionDir)_Application.cmd $(SolutionDir) $(ProjectName)</PostBuildEvent>
+  </PropertyGroup>
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>21585</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost/transactions</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
