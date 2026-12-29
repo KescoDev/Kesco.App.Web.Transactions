@@ -1,0 +1,27 @@
+[submodule "Kesco.Lib.Log"]
+	path = Kesco.Lib.Log
+	url = https://github.com/KescoDev/Kesco.Lib.Log.git
+[submodule "Kesco.Lib.Web.Config"]
+	path = Kesco.Lib.Web.Config
+	url = https://github.com/KescoDev/_V3_Kesco.Lib.Web.Config.git
+[submodule "Kesco.Lib.Web.ConvertExtention"]
+	path = Kesco.Lib.Web.ConvertExtention
+	url = https://github.com/KescoDev/_V3_Kesco.Lib.Web.ConvertExtention.git
+[submodule "Kesco.Lib.Web.Corporate"]
+	path = Kesco.Lib.Web.Corporate
+	url = https://github.com/KescoDev/_V3_Kesco.Lib.Web.Corporate.git
+[submodule "Kesco.Lib.Web.DBManager"]
+	path = Kesco.Lib.Web.DBManager
+	url = https://github.com/KescoDev/_V3_Kesco.Lib.Web.DBManager.git
+[submodule "Kesco.Lib.Web.DataObjectModel"]
+	path = Kesco.Lib.Web.DataObjectModel
+	url = https://github.com/KescoDev/_V3_Kesco.Lib.Web.DataObjectModel.git
+[submodule "Kesco.Lib.Web.DocTypes"]
+	path = Kesco.Lib.Web.DocTypes
+	url = https://github.com/KescoDev/_V3_Kesco.Lib.Web.DocTypes.git
+[submodule "Kesco.Lib.Web.Entities"]
+	path = Kesco.Lib.Web.Entities
+	url = https://github.com/KescoDev/_V3_Kesco.Lib.Web.Entities.git
+[submodule "Kesco.Lib.Web.TreeViewer"]
+	path = Kesco.Lib.Web.TreeViewer
+	url = https://github.com/KescoDev/_V3_Kesco.Lib.Web.TreeViewer.git
